@@ -1,0 +1,13 @@
+# Large local training corpus; do not commit to regular Git.
+/training_data/train.txt
+
+*.pth
+*.pt
+*.bin
+*.parquet
+training_data/
+factual_data_large.txt
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
